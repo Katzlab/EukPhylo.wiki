@@ -16,11 +16,11 @@ PhyloToL is…
 * Appendices
 
 ##PhyloToL Part 2 = generating MSAs and gene trees
-Overview of the process
-Producing MSA - curated or not (PreG - Guidance)
-Filtering on GC3 content
-Making Trees 
-Contamination loop - additional curation 
+* Overview of the process
+* Producing MSA - curated or not (PreG - Guidance)
+* Filtering on GC3 content
+* Making Trees 
+* Contamination loop - additional curation 
 
 ## Databases
 PTL6-Hook
