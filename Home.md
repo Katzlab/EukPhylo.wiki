@@ -8,10 +8,10 @@ PhyloToL is…
 
 ## PhyloToL Part I = determining gene families
 * Overview
-* Set up
+* Set up (Becky)
 * The hook - for determining gene families
-* Processing transcriptomes
-* Processing genomes with CDs
+* Processing transcriptomes (Becky)
+* Processing genomes with CDs (Becky)
 * Starting at different points in the process (Folder structure)
 * Appendices
 
