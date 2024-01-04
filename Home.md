@@ -8,7 +8,7 @@ PhyloToL is…
 
 ## PhyloToL Part I = determining gene families
 * Overview
-* Set up (Becky)
+* [Set up](https://github.com/Katzlab/PhyloToL-6/wiki/Set-up) (Becky)
 * The hook - for determining gene families
 * Processing transcriptomes (Becky)
 * Processing genomes with CDs (Becky)
