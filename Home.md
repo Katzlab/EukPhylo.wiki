@@ -15,7 +15,7 @@ PhyloToL is…
 * Starting at different points in the process (Folder structure)
 * Appendices
 
-##PhyloToL Part 2 = generating MSAs and gene trees
+## PhyloToL Part 2 = generating MSAs and gene trees
 * Overview of the process
 * Producing MSA - curated or not (PreG - Guidance)
 * Filtering on GC3 content
