@@ -1,6 +1,6 @@
 ## Transcriptomes
 ### What you need in Transcriptomes folder:
-* A folder called “<span style="color:orange;">AssembledTranscripts</span>” with your assembled transcript fasta files
+* A folder called “<font color="orange">AssembledTranscripts</font>” with your assembled transcript fasta files
 * A folder called “Databases” with the three folders:
   * db_BvsE (how we ID likely-bacterial sequences)
   * db_StopFreq (for stop codon assignment)
