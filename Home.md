@@ -10,8 +10,8 @@ PhyloToL is…
 * Overview
 * [Set up](https://github.com/Katzlab/PhyloToL-6/wiki/Set-up) (Becky)
 * The hook - for determining gene families
-* [Processing transcriptomes](https://docs.google.com/document/d/1pXMPZwK17yfk5-kIGYzwTSTO-5ggoMq-5II16nAPWAo/edit#heading=h.8x3mmghlk1c5)
-* [Processing genomes](https://docs.google.com/document/d/1pXMPZwK17yfk5-kIGYzwTSTO-5ggoMq-5II16nAPWAo/edit#heading=h.15uyieg4qumy) with CDs (Becky)
+* [Processing transcriptomes](https://docs.google.com/document/d/1pXMPZwK17yfk5-kIGYzwTSTO-5ggoMq-5II16nAPWAo/edit#heading=h.masnnqe0fycn)
+* [Processing genomes](https://docs.google.com/document/d/1pXMPZwK17yfk5-kIGYzwTSTO-5ggoMq-5II16nAPWAo/edit#heading=h.15uyieg4qumy) with CDs
 * Starting at different points in the process (Folder structure)
 * Appendices
 
