@@ -10,7 +10,7 @@ We also provide a suite of utility scripts for describing data output by PhyloTo
 * [The Hook Database](https://github.com/Katzlab/PhyloToL-6/wiki/phylotol-part-1#the-hook-database)
 * [Running]
 > ** [Processing transcriptomes](https://github.com/Katzlab/PhyloToL-6/wiki/phylotol-part-1#processing-transcriptomes)
-> ** [Processing genomes](https://github.com/Katzlab/PhyloToL-6/wiki/Part1phylotol-part-1#processing-genomes)
+** [Processing genomes](https://github.com/Katzlab/PhyloToL-6/wiki/Part1phylotol-part-1#processing-genomes)
 
 ## PhyloToL Part 2
 * [Overview & modularity](https://github.com/Katzlab/PhyloToL-6/wiki/phylotol-part-2#overview-and-modularity)
