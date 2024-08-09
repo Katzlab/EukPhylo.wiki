@@ -2,8 +2,8 @@
 
 # Overlap and similarity filters
 
-#Guidance
+# Guidance
 
-#Gene trees
+# Gene trees
 
-#Contamination loop
+# Contamination loop
