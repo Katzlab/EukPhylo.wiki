@@ -5,7 +5,7 @@ The core PhyloToL pipeline comprises two main components, which we refer to as P
 We also provide a suite of utility scripts for describing data output by PhyloToL (e.g. basic sequence statistics such as composition, coverage, and length) as well as performing some of PhyloToL's more complex operations (e.g. "clade-grabbing") in a stand-alone form.
 
 ## PhyloToL Part 1
-* [Overview & modularity](https://github.com/Katzlab/PhyloToL-6/wiki/PTL1-Overview)
+* [Overview & modularity](https://github.com/Katzlab/PhyloToL-6/wiki/Part1/PTL1-Overview)
 * [Set up](https://github.com/Katzlab/PhyloToL-6/wiki/Set-up)
 * [The Hook Database](https://github.com/Katzlab/PhyloToL-6/wiki/Hook)
 * [Processing transcriptomes](https://github.com/Katzlab/PhyloToL-6/wiki/Processing-transcriptomes)
