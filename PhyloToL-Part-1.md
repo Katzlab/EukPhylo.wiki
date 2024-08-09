@@ -14,7 +14,7 @@ The following are required to run PhyloToL part 1. The dependencies are confirme
 
 #### Transcriptomes
 
-[[https://github.com/Katzlab/PhyloToL-6/tree/main/other/PTL1_trans_foldersetup.png]]
+![Folder setup](https://github.com/Katzlab/PhyloToL-6/tree/main/other/ptl1_trans_foldersetup.png)
 
 #### Genomes
 
