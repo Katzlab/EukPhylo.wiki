@@ -38,6 +38,7 @@ To run the CL, use a similar command structure as described for running PhyloToL
 | --nloops  | no | _int_ | Number of iterations | 5 |
 | --sister_rules  | in sisters mode | Path to a file | Sisters rules file | none |
 | --subsister_rules  | in subsisters mode | Path to a file | Subsisters rules file | none |
+| --clade_grabbing_rules  | in clade mode | Path to a file | Clade-grabbing rules file | none |
 
 
 
