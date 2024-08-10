@@ -1,4 +1,4 @@
-## How do I set up my names and fasta files
+## How do I set up my names and fasta files?
 
 ### Required elements are: 
 * unique 10 digit code for each taxon (e.g. Op_me_Hsap for humans, Ba_pg_Ecol for _E. coli_)
