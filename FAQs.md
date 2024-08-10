@@ -5,3 +5,6 @@
 * some unique identifier
 * for Part 2, each sequence name should end with a 10 digit code for each gene family (e.g. OG6_123456)
 * example: >Op_me_Hsap_HP067328_OG6_124578
+
+
+FAQs
