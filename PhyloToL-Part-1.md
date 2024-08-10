@@ -65,6 +65,8 @@ Replacing the PhyloToL Hook DB with a user-defined set of gene families is strai
 
 
 
-## Processing transcriptomes
+## Running PhyloToL part 1
 
-## Processing genomes
+### Processing transcriptomes
+
+### Processing genomes
