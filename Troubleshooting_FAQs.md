@@ -1,0 +1,1 @@
+* [Troubleshooting Guide](https://github.com/Katzlab/PhyloToL-6/wiki/Troubleshooting_FAQs*Troubleshooting_Guide)
