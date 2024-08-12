@@ -73,7 +73,7 @@ Role of each script
 
 
 To run the PhyloToL part 1 for processing transcriptomes, run:
-`python Scripts/wrapper.py --first_script 1 --last_script 7 --assembled_transcripts AssembledTranscripts --output . --genetic_code Gcode.txt --databases Databases > log.txt`
+* `python Scripts/wrapper.py --first_script 1 --last_script 7 --assembled_transcripts AssembledTranscripts --output . --genetic_code Gcode.txt --databases Databases > log.txt`
 
 Available parameters are:
 | Parameter | Type| Options| Description|
