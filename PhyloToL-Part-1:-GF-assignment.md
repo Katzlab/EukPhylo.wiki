@@ -68,5 +68,6 @@ Replacing the PhyloToL Hook DB with a user-defined set of gene families is strai
 ## Running PhyloToL part 1
 
 ### Processing transcriptomes
-<img src="https://github.com/Katzlab/PhyloToL-6/blob/main/Other/PTL1_Processing_Transcriptomes_scripts.png" width="30%">
+<img src="https://github.com/Katzlab/PhyloToL-6/blob/main/Other/PTL1_Processing_Transcriptomes_scripts.png" width="100%">
+
 ### Processing genomes
