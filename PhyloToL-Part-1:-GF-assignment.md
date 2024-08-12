@@ -74,8 +74,9 @@ Role of each script
 Main inputs : A folder containing the assembled transcripts, a folder containing the Databases, and a folder containing the scripts.
 *Optional inputs : Gcodes.txt and Conspecific.txt
 Outputs : ReadyToGo files (AA and NTD), taxon summary, and sequence summary. 
-* The Gcodes.txt is a tab separated txt file containing the genetic code of the taxa. This will most likely not be needed except for some organisms like ciliates
+* The Gcodes.txt is a tab separated txt file containing the genetic code of the taxa. This will most likely not be needed except for some organisms like ciliates.
 Example:
+
 | EE_uc_Me03  | Universal | 
 | EE_uc_Me04  | Universal | 
 | EE_uc_Me05  | Universal | 
