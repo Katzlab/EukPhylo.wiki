@@ -85,8 +85,9 @@ Role of each script
 | Sr_ci_Bjap  | Blepharisma | 
 
 * *The Conspecific.txt is similar and is only needed for cross plate contamination removal. 
-| Taxa  | plate | 
-| ----------- | --------- |
+
+| Taxa  | plate| 
+| ----------- | ----------------- |
 | EE_uc_Me03  | Metatranscriptome | 
 | EE_uc_Me04  | Metatranscriptome | 
 | EE_uc_Me05  | Metatranscriptome | 
