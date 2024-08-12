@@ -1,1 +1,1 @@
-[F](https://github.com/Katzlab/PhyloToL-6/wiki/TroubleShooting-&-FAQs/FAQs)
+[F](https://github.com/Katzlab/PhyloToL-6/wiki/FAQs)
