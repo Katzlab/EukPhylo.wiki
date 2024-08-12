@@ -77,7 +77,7 @@ Outputs : ReadyToGo files (AA and NTD), taxon summary, and sequence summary.
 * The Gcodes.txt is a tab separated txt file containing the genetic code of the taxa. This will most likely not be needed except for some organisms like ciliates.
 Example:
 
-| Parameter  | Required | 
+| EE_uc_Me03  | Universal | 
 | ----------- | --------- |
 | EE_uc_Me03  | Universal | 
 | EE_uc_Me04  | Universal | 
