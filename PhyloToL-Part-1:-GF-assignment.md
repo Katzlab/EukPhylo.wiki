@@ -71,7 +71,7 @@ Replacing the PhyloToL Hook DB with a user-defined set of gene families is strai
 Role of each script
 <img src="https://github.com/Katzlab/PhyloToL-6/blob/main/Other/PTL1_Processing_Transcriptomes_scripts.png" width="100%">
 
-* **Main inputs** : A folder containing the assembled transcripts, a folder containing the Databases, and a folder containing the [Scripts](https://github.com/Katzlab/PhyloToL-6/tree/main/PTL1/Transcriptomes/Scripts).
+* **Main inputs** : A folder containing the assembled [transcripts](https://github.com/Katzlab/PhyloToL-6/tree/main/PTL1/Transcriptomes/TestData), a folder containing the Databases, and a folder containing the [Scripts](https://github.com/Katzlab/PhyloToL-6/tree/main/PTL1/Transcriptomes/Scripts).
 * **Outputs** : ReadyToGo files (AA and NTD) and taxon summary.
 * *Optional inputs : Gcodes.txt and Conspecific.txt
 * *The Gcodes.txt is a tab separated txt file containing the genetic code of the taxa. This will most likely not be needed except for some organisms like ciliates.
