@@ -75,7 +75,7 @@ Role of each script
 * Outputs : ReadyToGo files (AA and NTD), taxon summary, and sequence summary.
 * *Optional inputs : Gcodes.txt and Conspecific.txt
 * *The Gcodes.txt is a tab separated txt file containing the genetic code of the taxa. This will most likely not be needed except for some organisms like ciliates.
-* Example:
+* _Example:_
 
 | Taxa  | Genetic code | 
 | ----------- | --------- |
@@ -85,6 +85,7 @@ Role of each script
 | Sr_ci_Bjap  | Blepharisma | 
 
 * *The Conspecific.txt is similar and is only needed for cross plate contamination removal. 
+* _Example:_
 
 | Taxa  | plate| 
 | ----------- | ----------------- |
