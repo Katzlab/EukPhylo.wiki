@@ -102,7 +102,7 @@ To process transcriptomes, run:
 * --output = path to output folder
 * --genetic_code = specified genetic code, name of .txt file with Genetic codes
 * -d = path to Databases folder 
-* />log.txt = if added to the end of the command, it will output a log file with progress, warning, or error messages
+* / >log.txt = if added to the end of the command, it will output a log file with progress, warning, or error messages
 * *For running with cross plate contamination removal, add `-x -n Conspecific.txt` to the line of code.
 
 ### Processing genomes
