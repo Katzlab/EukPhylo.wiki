@@ -25,4 +25,5 @@ We also provide a suite of utility scripts for describing data output by PhyloTo
 ## Other
 * [Utility scripts](https://github.com/Katzlab/PhyloToL-6/wiki/Utilities)
 * [Troubleshooting and FAQs](https://github.com/Katzlab/PhyloToL-6/wiki/Troubleshooting_FAQs)
+ * [FAQs](https://github.com/Katzlab/PhyloToL-6/wiki/TroubleShooting-&-FAQs#faqs)
 
