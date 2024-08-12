@@ -95,7 +95,7 @@ Role of each script
 
 To process transcriptomes, run:
 
-'python wrapper.py -1 1 -2 7 --assembled_transcripts AssembledTranscripts -o . --genetic_code Universal -d Databases > log.txt'
+`python wrapper.py -1 1 -2 7 --assembled_transcripts AssembledTranscripts -o . --genetic_code Universal -d Databases > log.txt`
 
 
 ### Processing genomes
