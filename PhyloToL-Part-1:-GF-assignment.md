@@ -106,3 +106,5 @@ To process transcriptomes, run:
 * *For running with cross plate contamination removal, add `-x -n Conspecific.txt` to the line of code.
 
 ### Processing genomes
+Role of each script
+<img src="https://github.com/Katzlab/PhyloToL-6/blob/main/Other/PTL1_Processing_Genomes_scripts.png" width="100%">
