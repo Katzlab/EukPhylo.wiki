@@ -100,7 +100,7 @@ As you run PhyloToL part 1 on transcriptomes, you might want to remove sequences
 
 Example of a Conspecific.txt file
  | Taxa  | plate | 
-| —------------  | —------------------ | 
+| ----- |------  | 
 | EE_uc_Me04  | Metatranscriptome | 
 | EE_uc_Me05  | Metatranscriptome | 
 | EE_uc_Me06  | Metatranscriptome | 
