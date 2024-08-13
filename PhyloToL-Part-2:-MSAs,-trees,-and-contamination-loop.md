@@ -18,7 +18,7 @@ The code to run PhyloToL Part 2 in full is
 
 Example of listofOGs.txt
 >OG6_111062
->OG6_105827
+OG6_105827
 >OG6_107533
 >OG6_116087
 >OG6_105227
