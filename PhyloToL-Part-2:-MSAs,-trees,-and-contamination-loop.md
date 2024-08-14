@@ -32,6 +32,8 @@ For those users interested in eukaryotic phylogeny, we provide a database of 1,0
 
 # Running PhyloToL Part 2
 
+You can find exemplar Run for PhyloToL in [figshare](https://figshare.com/account/projects/196552/articles/26662018?file=48495760)
+
 Once you have set up your run folder as described in the Setup section above, you're ready to run PhyloToL part 2. The pipeline is highly modular, and contains five main sections:
 1. pre-Guidance (groups your sequences by GF instead of by sample and applies some basic filters; produces an unaligned amino acid file for each GF)
 2. Guidance (aligns your amino acid sequences and iteratively removes putative non-homologs; produces an aligned amino acid file for each GF)
@@ -139,6 +141,8 @@ The contamination coop (CL) is implemented within PhyloToL to allow the removal 
 The CL runs iteratively and users must set the number of times that rules should be applied to reconstructed trees using the `--nloops` parameter. Starting with a set of trees and a list of rules (e.g., a sequence from a ciliate is to be removed if it falls sister to a known food source), PhyloToL will for each iteration: identify a list of sequences as contaminants (writing them out to a file called `SequencesRemoved_ContaminationLoop.txt`), generate a fasta file for each gene family excluding contaminating sequences, reconstruct an alignment using Guidance (or just MAFFT), and generate a new tree. The default setting is to run the CL for 5 loops, and users can inspect outputs to determine optimal number for their study.
 
 ### Contamination loop setup
+
+You can find exemplar Run for the Contamination Loop in [figshare](https://figshare.com/account/projects/196552/articles/26662018?file=48495760)
 
 The CL requires 1) a folder of alignments (it is most correct to not give gap trimmed alignments here) and 2) a folder of gene trees, and they should be formatted in the same way as output by the preceding steps of PhyloToL part 2 (i.e. in the "Output" folder, see above); most importantly, the alignment and tree files should begin with the same unique GF identifer. You can also give it data _not_ output by PhyloToL, but you will need to match the folder, file, and sequence name formats.
 
