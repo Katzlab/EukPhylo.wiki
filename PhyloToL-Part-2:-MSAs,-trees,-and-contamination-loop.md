@@ -131,7 +131,7 @@ After homology assessment and building MSAs (the Guidance step), PhyloToL trims 
  
 Argument | Default | Choices | Description
 -- | -- | -- | --
---tree_method | iqtree | iqtree, raxml, all | Program to use for tree-building.
+--tree_method | iqtree | iqtree, raxml, fasttree | Program to use for tree-building.
 
 ## Contamination loop
 
