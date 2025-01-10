@@ -4,6 +4,8 @@ The core PhyloToL pipeline comprises two main components, which we refer to as P
 
 We also provide a suite of utility scripts for describing data output by PhyloToL (e.g. basic sequence statistics such as composition, coverage, and length) as well as performing some of PhyloToL's more complex operations (e.g. "clade-grabbing") in a stand-alone form.
 
+Example output files for PhyloToL part 2 and the contamination loop can be found [here](https://doi.org/10.6084/m9.figshare.26662018.v1).
+
 ## PhyloToL Part 1 – Gene family assignment
 * [Overview and modularity](https://github.com/Katzlab/PhyloToL-6/wiki/phylotol-part-1:-gf-assignment#overview-and-modularity)
 * [Setup](https://github.com/Katzlab/PhyloToL-6/wiki/phylotol-part-1:-gf-assignment#setup)
