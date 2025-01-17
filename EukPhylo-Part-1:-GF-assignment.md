@@ -4,7 +4,7 @@ EukPhylo part 1 assigns gene families (GFs) to assembled transcripts or genomic 
 
 ## Setup
 
-Running part 1 requires a set of scripts, a small number of databases, and input data in the form of either assembled transcripts or genome CDS. Below is a description of everything you need in order to start running PTLp1 on transcriptomic or genomic samples.
+Running part 1 requires a set of scripts, a small number of databases, and input data in the form of either assembled transcripts or genome CDS. Below is a description of everything you need in order to start running part 1 on transcriptomic or genomic samples.
 
 ### Dependencies
 
