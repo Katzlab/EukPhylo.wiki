@@ -92,8 +92,8 @@ Here add detail of each options possible:
 * log.txt = if added to the end of the command, it will output a log file with progress, warning, or error messages 
 
 ### Output:
-ReadyToGo = AA, NTD
-Sequences summary
+* ReadyToGo = AA, NTD
+* Sequences summary
 
 ### Modularity of options and replacing the Hook database
 EukPhylo part 1 for genomes is composed of 5 scripts. User can choose to start or stop at each step by changing the -1 and/or -2 options.
