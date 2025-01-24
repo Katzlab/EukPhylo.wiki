@@ -39,7 +39,7 @@ EukPhylo part 1 runs CDS (genome) or assembled transcripts (transcriptome) throu
 ### Set Up:
 * A folder called “AssembledTranscripts” with your assembled transcript fasta files
 * A folder called “Databases” with the three sub folders:
-* * db_BvsE (how we ID likely-bacterial sequences)
+    * * db_BvsE (how we ID likely-bacterial sequences)
 * * db_StopFreq (for stop codon assignment)
 * * db_OG
 * * * Hook *.dmnd file ([Current version Hook-6.6.dmnd])
