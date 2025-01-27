@@ -62,7 +62,7 @@ Here add detail of each option possible:
 ### Output:
 > ReadyToGo = AA, NTD
 
-> Sequences statistics and summary
+> Summary and statistics of sequences
 
 ### Modularity of options and replacing the Hook database
 EukPhylo part 1 for transcriptomes is composed of 7 scripts. User can choose to start or stop at each step by changing the -1 and/or -2 options.
@@ -95,8 +95,9 @@ Here add detail of each options possible:
 * log.txt = if added to the end of the command, it will output a log file with progress, warning, or error messages 
 
 ### Output:
-> ReadyToGo = AA, NTD
-> Sequences statistics and summary
+> ReadyToGo files = AA, NTD
+
+> Summary and statistics of sequences
 
 ### Modularity of options and replacing the Hook database
 EukPhylo part 1 for genomes is composed of 5 scripts. User can choose to start or stop at each step by changing the -1 and/or -2 options.
