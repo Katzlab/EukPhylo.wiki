@@ -81,8 +81,9 @@ To add the XPC option, only available for transcriptomes, user need to add the -
 * A folder called “Scripts” filled with the 10 scripts from [here](https://github.com/Katzlab/PhyloToL-6/tree/main/PTL1/Genomes/Scripts) on Github. To run locally, pull out all scripts into main folder 
 
 ### Running:
+```
 python wrapper.py -1 1 -2 5 --cds CDS -o Output_Folder --genetic_code Gcodes.txt -d Databases > log.txt
-
+```
 Here add detail of each options possible:
 * -1 = start script
 * -2 = end script
