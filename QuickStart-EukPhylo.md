@@ -60,7 +60,7 @@ Here add detail of each option possible:
 * log.txt = if added to the end of the command, it will output a log file with progress, warning, or error messages
 
 ### Output:
-> ReadyToGo = AA, NTD
+> ReadyToGo files = AA, NTD
 
 > Summary and statistics of sequences
 
