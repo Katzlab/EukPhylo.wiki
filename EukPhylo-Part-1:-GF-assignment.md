@@ -76,7 +76,7 @@ Replacing the EukPhylo Hook Database with a user-defined set of gene families is
 
 ## Processing transcriptomes
 
-Running PTL6p1 relies on a variety of scripts as described here:
+Running EPp1 relies on a variety of scripts as described here:
 <img src="https://github.com/Katzlab/EukPhylo/blob/main/Other/PTL1_Processing_Transcriptomes_scripts.png" width="100%">
 
 Running EukPhylo Part 1 on transcriptomes requires three items in your main directory:
