@@ -62,7 +62,7 @@ Code parameters:
 | > log.txt | If added to the end of the command, it will output a log file with progress, warning, or error messages.| 
 
 ### Output:
-> ReadyToGo files = AA, NTD
+> ***ReadyToGo files = AA, NTD***
 
 > Summary and statistics of sequences
 
