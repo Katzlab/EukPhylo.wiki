@@ -137,30 +137,30 @@ Here is a list of options or parameters user can add to the basic command line:
 
 * '--force', action = 'store_true', help = 'Overwrite all existing files in the "Output" folder.')
 * Changing tree building program 
-* * '--tree_method', default = 'iqtree', choices = {'iqtree', 'raxml', 'all'}, help = 'Program to use for tree-building')
+    * '--tree_method', default = 'iqtree', choices = {'iqtree', 'raxml', 'all'}, help = 'Program to use for tree-building')
 
 * Changing parameters for blast and Guidance
-* * '--blast_cutoff', default = 1e-20, type = float, help = 'Blast e-value cutoff')
-* * '--len_cutoff', default = 10, type = int, help = 'Amino acid length cutoff for removal of very short sequences after column removal in Guidance.')
-* * '--guidance_iters', default = 5, type = int, help = 'Number of Guidance iterations for sequence removal')
-* * '--seq_cutoff', default = 0.3, type = float, help = 'During guidance, taxa are removed if their score is below this cutoff')
-* * '--col_cutoff', default = 0.0, type = float, help = 'During guidance, columns are removed if their score is below this cutoff')
-* * '--res_cutoff', default = 0.0, type = float, help = 'During guidance, residues are removed if their score is below this cutoff')
-* * '--guidance_threads', default = 20, type = int, help = 'Number of threads to allocate to Guidance')
+    * '--blast_cutoff', default = 1e-20, type = float, help = 'Blast e-value cutoff')
+    * '--len_cutoff', default = 10, type = int, help = 'Amino acid length cutoff for removal of very short sequences after column removal in Guidance.')
+    * '--guidance_iters', default = 5, type = int, help = 'Number of Guidance iterations for sequence removal')
+    * '--seq_cutoff', default = 0.3, type = float, help = 'During guidance, taxa are removed if their score is below this cutoff')
+    * '--col_cutoff', default = 0.0, type = float, help = 'During guidance, columns are removed if their score is below this cutoff')
+    * '--res_cutoff', default = 0.0, type = float, help = 'During guidance, residues are removed if their score is below this cutoff')
+    * '--guidance_threads', default = 20, type = int, help = 'Number of threads to allocate to Guidance')
 
 * Enabling the reduction of too similar sequences
-* * Necessary options:
-* * * '--similarity_filter', action = 'store_true', help = 'Run the similarity filter in pre-Guidance')
-* * * '--sim_cutoff', default = 1, type = float, help = 'Sequences from the same taxa that are assigned to the same OG are removed if they are more similar than this cutoff')
-* * Optional options: only apply the option on some taxa
-* * '--sim_taxa', default = None, help = 'Path to the file with the taxa (10-digit codes) to apply the similarity filter on.')
+    * Necessary options:
+        * '--similarity_filter', action = 'store_true', help = 'Run the similarity filter in pre-Guidance')
+        * '--sim_cutoff', default = 1, type = float, help = 'Sequences from the same taxa that are assigned to the same OG are removed if they are more similar than this cutoff')
+    * Optional options: only apply the option on some taxa
+    * '--sim_taxa', default = None, help = 'Path to the file with the taxa (10-digit codes) to apply the similarity filter on.')
 
 * Removing sequences at the start of EukPhylo part 2 (list of sequences known by user to be removed)
-* * '--blacklist', type = str, help = 'A text file with a list of sequence names not to consider')
+    * '--blacklist', type = str, help = 'A text file with a list of sequence names not to consider')
 
 * Removing sequences based on GC composition
-* * This needs first to identify the sequences by OGA, OGG, OG6, with the utility script OGidentifiers.py
-* * '--og_identifier', default = 'OG', choices = {'OG','OG6','OGA','OGG'}, help = 'Program to use for selecting seq by GC width')
+    * This needs first to identify the sequences by OGA, OGG, OG6, with the utility script OGidentifiers.py
+    * '--og_identifier', default = 'OG', choices = {'OG','OG6','OGA','OGG'}, help = 'Program to use for selecting seq by GC width')
 
 
 ### Contamination Removal 
