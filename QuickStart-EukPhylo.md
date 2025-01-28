@@ -33,7 +33,7 @@ Dependencies & third party tools, along with the versions that we use at the Kat
 
 # EukPhylo part 1 = Assigning Gene families
 
-EukPhylo part 1 runs CDS (genome) or assembled transcripts (transcriptome) through several scripts in order (5 for CDS, 7 for assembled transcripts). These scripts are run through a ‘wrapper’ script.
+EukPhylo part 1 runs CDS (genome) or assembled transcripts (transcriptome) through several scripts in order (5 for CDS, 7 for assembled transcripts) to produce ReadyToGo files. These scripts are run through a ‘wrapper’ script.
 
 ## Transcriptomes:
 ### Set Up:
