@@ -52,7 +52,7 @@ python wrapper.py -1 1 -2 7 --assembled_transcripts AssembledTranscripts -o Outp
 ```
 Code parameters:
 | Parameter | Description|
-| ----------------|----------------- |
+| :--- |:---  |
 |  -1 | Start/first script to run.| 
 | -2 | End/last script to run.| 
 |--assembled_transcripts | Path to folder with Assembled transcripts in fasta format.| 
