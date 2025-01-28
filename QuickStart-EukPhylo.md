@@ -62,9 +62,9 @@ Code parameters:
 | > log.txt | If added to the end of the command, it will output a log file with progress, warning, or error messages.| 
 
 ### Output:
-> **ReadyToGo files = AA, NTD**
+1. **ReadyToGo files = AA, NTD**
 
-> **Summary and statistics of sequences**
+2. **Summary and statistics of sequences**
 
 ### Modularity of options and replacing the Hook database
 EukPhylo part 1 for transcriptomes is composed of 7 scripts. User can choose to start or stop at each step by changing the -1 and/or -2 options.
