@@ -117,7 +117,7 @@ If a user choose to use their own gene families database, they need to replace t
 * A .txt file containing your list of OGs to build trees with, for example: listofOGs.txt
 
 
-## Running
+### Running
 
 ### Basic running for building MSAs and Trees
 `python3 Scripts/phylotol.py --start raw --end trees --gf_list  listofOGs.txt --taxon_list taxon_list.txt --data OutgroupR2Gs --output Output_folder  > Output1.out`
