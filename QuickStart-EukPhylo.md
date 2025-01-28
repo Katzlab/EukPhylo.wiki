@@ -122,9 +122,7 @@ If a user choose to use their own gene families database, they need to replace t
 ## Running
 
 ### Basic running for building MSAs and Trees
-```
-python3 Scripts/phylotol.py --start raw --end trees --gf_list  listofOGs.txt --taxon_list taxon_list.txt --data OutgroupR2Gs --output Output_folder  > Output1.out
-```
+`python3 Scripts/phylotol.py --start raw --end trees --gf_list  listofOGs.txt --taxon_list taxon_list.txt --data OutgroupR2Gs --output Output_folder  > Output1.out`
 
 For information on each of the possible input parameters, read below and run “python phylotol.py --help”
 
