@@ -83,6 +83,7 @@ To add the XPC option, only available for transcriptomes, user need to add the -
 
 ### Running:
 `python wrapper.py -1 1 -2 5 --cds CDS -o Output_Folder --genetic_code Gcodes.txt -d Databases > log.txt`
+
 Code parameters:
 | Parameter | Description|
 | :--- |:---  |
