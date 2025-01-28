@@ -48,6 +48,7 @@ EukPhylo part 1 runs CDS (genome) or assembled transcripts (transcriptome) throu
 
 ### Running:
 `python wrapper.py -1 1 -2 7 --assembled_transcripts AssembledTranscripts -o Output_Folder --genetic_code Universal -d Databases > log.txt`
+
 Code parameters:
 | Parameter | Description|
 | :--- |:---  |
