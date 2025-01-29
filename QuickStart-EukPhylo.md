@@ -122,7 +122,7 @@ In a main project directory:
 * Create a list of OGs for tree building called `OG_list.txt`
 
 
-### Running
+### Running:
 
 Basic running for building MSAs and Trees:
 
