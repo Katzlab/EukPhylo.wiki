@@ -47,7 +47,9 @@ EukPhylo part 1 runs CDS (genome) or assembled transcripts (transcriptome) throu
 * A folder called “Scripts” with scripts from [here](https://github.com/Katzlab/PhyloToL-6/tree/main/PTL1/Transcriptomes/Scripts) on Github
 
 ### Running:
-```python wrapper.py -1 1 -2 7 --assembled_transcripts AssembledTranscripts -o Output_Folder --genetic_code Universal -d Databases > log.txt```
+```
+python wrapper.py -1 1 -2 7 --assembled_transcripts AssembledTranscripts -o Output_Folder --genetic_code Universal -d Databases > log.txt
+```
 
 Code parameters:
 | Parameter | Description|
