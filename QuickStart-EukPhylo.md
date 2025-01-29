@@ -114,7 +114,7 @@ If a user choose to use their own gene families database, they need to replace t
 ## MSAs and Trees
 ### Set up:
 In a main project directory:
-* Create a `Scripts` folder with scripts from [here](https://github.com/Katzlab/EukPhylo/tree/main/PTL2/Scripts) on Github
+* Create a `Scripts` folder with scripts from GitHub [here](https://github.com/Katzlab/EukPhylo/tree/main/PTL2/Scripts)
     * In addition to the scripts, also add the `trimal-trimAl` and `guidance.v2.02` folders, as downloaded from [here](https://github.com/inab/trimal) and [here](https://github.com/anzaika/guidance)
 * Create an empty output folder (e.g. `Output`) for results (i.e. guidance and tree outputs)
 * Include a list of ten-digit codes for your target and outgroup taxa called `taxon_list.txt`
