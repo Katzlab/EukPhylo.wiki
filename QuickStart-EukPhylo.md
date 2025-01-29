@@ -108,7 +108,7 @@ EukPhylo part 1 for genomes is composed of 5 scripts. User can choose to start o
 If a user choose to use their own gene families database, they need to replace the Hook.fasta file in the Database folder, and build a diamond version of their own file; with adjusting the naming system of sequences as the only requirement.
 
 
-# EukPhylo part 2 = MSA - Trees - Contamination Removal - Concatenation
+# EukPhylo part 2 = MSAs, Trees, Contamination Removal, and Concatenation
 
 
 ## MSAs and Trees
