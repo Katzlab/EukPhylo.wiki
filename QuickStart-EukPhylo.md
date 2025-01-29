@@ -111,7 +111,7 @@ If a user choose to use their own gene families database, they need to replace t
 # EukPhylo part 2 = MSA - Trees - Contamination Removal - Concatenation
 
 
-## EPp2
+## MSAs and Trees
 ### Set up:
 * A folder called “Scripts” with scripts from [here](https://github.com/Katzlab/EukPhylo/tree/main/PTL2/Scripts) on Github
  * Inside the Scripts folder, you also need to add the trimal-trimAl and guidance.v2.02 folders, as downloaded from [here](http://trimal.cgenomics.org/downloads) and [here](https://github.com/anzaika/guidance)
@@ -167,6 +167,6 @@ Here is a list of options or parameters user can add to the basic command line:
     * '--og_identifier', default = 'OG', choices = {'OG','OG6','OGA','OGG'}, help = 'Program to use for selecting seq by GC width')
 
 
-### Contamination Removal 
+## Contamination Removal 
 
-### Concatenation
+## Concatenation
