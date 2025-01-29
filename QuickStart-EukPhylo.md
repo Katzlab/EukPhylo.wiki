@@ -131,9 +131,9 @@ Basic running for building MSAs and Trees:
 For additional input parameter options, see table below or run: `python phylotol.py --help`
 
 |Flag|Options|Help|
-|:---|:---|:---|
-|`--start`|default = `raw`, choices = {`raw`, `unaligned`, `aligned`, `trees`}|Stage at which to start running PhyloToL|
-|`--end`|default = `trees`, choices = {`unaligned`, `aligned`, `trees`}|Stage until which to run PhyloToL. Options are `unaligned` (which will run up to but not including guidance), `aligned` (which will run up to but not including RAxML), and `trees` which will run through RAxML')|
+|:---|:-------|:---|
+|`--start`|default = `raw`, choices = `raw`, `unaligned`, `aligned`, `trees`|Stage at which to start running PhyloToL|
+|`--end`|default = `trees`, choices = `unaligned`, `aligned`, `trees`|Stage until which to run PhyloToL. Options are `unaligned` (which will run up to but not including guidance), `aligned` (which will run up to but not including RAxML), and `trees` which will run through RAxML')|
 |`--gf_list`|default = None|Path to the file with the GFs of interest. Only required if starting from the raw dataset|
 |`--taxon_list`|default = None| Path to the file with the taxa (10-digit codes) to include in the output|
 |`--data`|default = None|Path to the input dataset. The format of this varies depending on your --start parameter. If you are running the contamination loop starting with trees, this folder must include both trees AND a fasta file for each tree (with identical file names other than the extension) that includes an amino-acid sequence for each tip of the tree (with the sequence names matching exactly the tip names)|
