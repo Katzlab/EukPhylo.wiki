@@ -125,6 +125,7 @@ In a main project directory:
 ### Running
 
 Basic running for building MSAs and Trees:
+
 `python3 Scripts/phylotol.py --start raw --end trees --gf_list  OG_list.txt --taxon_list taxa.txt --data R2Gs --output Output  > Output.out`
 
 For information on each of the possible input parameters, read below and run “python phylotol.py --help”
