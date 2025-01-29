@@ -128,7 +128,7 @@ Basic running for building MSAs and Trees:
 
 `python3 Scripts/phylotol.py --start raw --end trees --gf_list  OG_list.txt --taxon_list taxa.txt --data R2Gs --output Output  > Output.out`
 
-For information on each of the possible input parameters, read below and run “python phylotol.py --help”
+For additional input parameter options, see below or run `python phylotol.py --help`
 
 * '--start', default = 'raw', choices = {'raw', 'unaligned', 'aligned', 'trees'}, help = 'Stage at which to start running PhyloToL.')
 * '--end', default = 'trees', choices = {'unaligned', 'aligned', 'trees'}, help = 'Stage until which to run PhyloToL. Options are "unaligned" (which will run up to but not including guidance), "aligned" (which will run up to but not including RAxML), and "trees" which will run through RAxML')
