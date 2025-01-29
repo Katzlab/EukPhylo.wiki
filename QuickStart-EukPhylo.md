@@ -130,6 +130,9 @@ Basic running for building MSAs and Trees:
 
 For additional input parameter options, see table below or run: `python phylotol.py --help`
 
+|Parameter|Description|
+|:---|:---|
+|`--start`|default = 'raw', choices = {'raw', 'unaligned', 'aligned', 'trees'}, help = 'Stage at which to start running PhyloToL.'|
 * '--start', default = 'raw', choices = {'raw', 'unaligned', 'aligned', 'trees'}, help = 'Stage at which to start running PhyloToL.')
 * '--end', default = 'trees', choices = {'unaligned', 'aligned', 'trees'}, help = 'Stage until which to run PhyloToL. Options are "unaligned" (which will run up to but not including guidance), "aligned" (which will run up to but not including RAxML), and "trees" which will run through RAxML')
 * '--gf_list', default = None, help = 'Path to the file with the GFs of interest. Only required if starting from the raw dataset.')
