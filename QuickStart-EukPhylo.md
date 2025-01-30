@@ -146,7 +146,7 @@ Below are several optional ways to parameterize EukPhylo Part 2
 General:
 |Parameter|Description|Help|
 |:---|:---|:---|
-|`--force`|action = `store_true`|Overwrites all existing files in the `Output` folder|
+|`--force`|action = store_true|Overwrites all existing files in the `Output` folder|
 |`--tree_method`|default = `iqtree`, choices = {`iqtree`, `raxml`, `all`|Change tree building software|
 
 For BLAST and GUIDANCE:
@@ -158,23 +158,28 @@ For BLAST and GUIDANCE:
 |`--seq_cutoff`|default = 0.3, type = float|During guidance, taxa are removed if their score is below this cutoff|
 |`--col_cutoff`|default = 0.0, type = float|During guidance, columns are removed if their score is below this cutoff|
 |`--res_cutoff`|default = 0.0, type = float|During guidance, residues are removed if their score is below this cutoff|
-|`--guidance_threads`|default = 20, type = int|`Number of threads to allocate to Guidance`|
+|`--guidance_threads`|default = 20, type = int|Number of threads to allocate to Guidance|
 
-* Enabling the reduction of too similar sequences
-    * Necessary options:
-        * '--similarity_filter', action = 'store_true', help = 'Run the similarity filter in pre-Guidance')
-        * '--sim_cutoff', default = 1, type = float, help = 'Sequences from the same taxa that are assigned to the same OG are removed if they are more similar than this cutoff')
-    * Optional options: only apply the option on some taxa
-    * '--sim_taxa', default = None, help = 'Path to the file with the taxa (10-digit codes) to apply the similarity filter on.')
+For reducing number of similar sequences:
+|Required parameter|Description|Help|
+|:---|:---|:---|
+|`--similarity_filter`|action = store_true|Run the similarity filter in pre-Guidance|
+|`--sim_cutoff`|default = 1, type = float|Sequences from the same taxa that are assigned to the same OG are removed if they are more similar than this cutoff|
+|Optional parameter|Description|Help| 
+    Optional options: only apply the option on some taxa
+|`--sim_taxa`|default = None|A file listing taxa (10-digit codes) to apply the similarity filter on (e.g. sim_taxa.txt)|
 
-* Removing sequences at the start of EukPhylo part 2 (list of sequences known by user to be removed)
-    * '--blacklist', type = str, help = 'A text file with a list of sequence names not to consider')
+For removing poor sequences (user informed):
+|Parameter|Description|Help|
+|:---|:---|:---|
+|`--blacklist`|type = str|A file listing sequence IDs to remove from analysis (e.g. to_remove.txt)|
 
-* Removing sequences based on GC composition
+For removing sequences based on GC composition:
+Note: you must first identify sequences with OGA, OGG, OG6 using the OGidentifiers.py script [here](?) on Github
+|Parameter|Description|Help|
+|:---|:---|:---|
     * This needs first to identify the sequences by OGA, OGG, OG6, with the utility script OGidentifiers.py
-    * '--og_identifier', default = 'OG', choices = {'OG','OG6','OGA','OGG'}, help = 'Program to use for selecting seq by GC width')
-
-
+|`--og_identifier`|default = `OG`, choices = `OG`,`OG6`,`OGA`,`OGG`|Select sequences by GC width|
 ## Contamination Removal 
 
 ## Concatenation
