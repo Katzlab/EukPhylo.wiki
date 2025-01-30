@@ -141,7 +141,7 @@ For additional input parameter options, see table below or run: `python phylotol
 
 
 ### Modularity of options
-Below are several optional ways to parameterize EukPhylo Part 2.
+Below are several optional ways to parameterize EukPhylo Part 2:
 
 |Parameter|Description|Help|
 |:---|:---|:---|
