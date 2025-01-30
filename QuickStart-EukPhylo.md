@@ -146,8 +146,7 @@ Below are several optional ways to parameterize EukPhylo Part 2.
 |Parameter|Description|Help|
 |:---|:---|:---|
 |`--force`|action = `store_true`|Overwrites all existing files in the `Output` folder|
-* Changing tree building program 
-|`--tree_method`|default = `iqtree`, choices = {`iqtree`, `raxml`, `all`|Change tree building software|
+|`--tree_method`|default = `iqtree`, choices = `iqtree`, `raxml`, `all`|Change tree building software|
 
 * '--force', action = 'store_true', help = 'Overwrite all existing files in the "Output" folder.')
 * Changing tree building program 
