@@ -141,7 +141,13 @@ For additional input parameter options, see table below or run: `python phylotol
 
 
 ### Modularity of options
-Here is a list of options or parameters user can add to the basic command line:
+Below are several optional ways to parameterize EukPhylo Part 2.
+
+|Parameter|Description|Help|
+|:---|:---|:---|
+|`--force`|action = `store_true`|help = Overwrite all existing files in the `Output` folder|
+* Changing tree building program 
+    * '--tree_method', default = 'iqtree', choices = {'iqtree', 'raxml', 'all'}, help = 'Program to use for tree-building')
 
 * '--force', action = 'store_true', help = 'Overwrite all existing files in the "Output" folder.')
 * Changing tree building program 
