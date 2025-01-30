@@ -165,6 +165,7 @@ Below are several optional ways to parameterize EukPhylo Part 2
 |:---|:---|:---|
 |`--similarity_filter`|action = store_true|Run the similarity filter in pre-Guidance|
 |`--sim_cutoff`|default = 1, type = float|Sequences from the same taxa that are assigned to the same OG are removed if they are more similar than this cutoff|
+
 |Optional parameter|Description|Help|
 |:---|:---|:---|
 |`--sim_taxa`|default = None|A file listing taxa (10-digit codes) to apply the similarity filter on (e.g. sim_taxa.txt)|
