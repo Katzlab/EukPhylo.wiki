@@ -177,7 +177,7 @@ Below are several optional ways to parameterize EukPhylo Part 2
 
 **For removing sequences based on GC composition:**
 
-*Note: you must first identify sequences with OGA, OGG, OG6 using the OGidentifiers.py script [here](?) on Github*
+*Note: you must first identify sequences with OGA, OGG, OG6 using the OGidentifiers.py script [here](https://github.com/Katzlab/EukPhylo/tree/main/Utilities/for_fastas) on Github*
 |Parameter|Options|Help|
 |:---|:---|:---|
 |`--og_identifier`|default = `OG`, choices = `OG`,`OG6`,`OGA`,`OGG`|Select sequences by GC width|
