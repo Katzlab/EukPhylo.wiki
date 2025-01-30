@@ -144,13 +144,13 @@ For additional input parameter options, see table below or run: `python phylotol
 Below are several optional ways to parameterize EukPhylo Part 2
 
 **General:**
-|Parameter|Description|Help|
+|Parameter|Options|Help|
 |:---|:---|:---|
 |`--force`|action = store_true|Overwrites all existing files in the `Output` folder|
 |`--tree_method`|default = `iqtree`, choices = {`iqtree`, `raxml`, `all`|Change tree building software|
 
 **For BLAST and GUIDANCE:**
-|Parameter|Description|Help|
+|Parameter|Options|Help|
 |:---|:---|:---|
 |`--blast_cutoff`|default = 1e-20, type = float|Blast e-value cutoff|
 |`--len_cutoff`|default = 10, type = int|Amino acid length cutoff for removal of very short sequences after column removal in Guidance|
@@ -161,23 +161,23 @@ Below are several optional ways to parameterize EukPhylo Part 2
 |`--guidance_threads`|default = 20, type = int|Number of threads to allocate to Guidance|
 
 **For reducing number of similar sequences:**
-|Required parameter|Description|Help|
+|Required parameter|Options|Help|
 |:---|:---|:---|
 |`--similarity_filter`|action = store_true|Run the similarity filter in pre-Guidance|
 |`--sim_cutoff`|default = 1, type = float|Sequences from the same taxa that are assigned to the same OG are removed if they are more similar than this cutoff|
 
-|Optional parameter|Description|Help|
+|Optional parameter|Options|Help|
 |:---|:---|:---|
 |`--sim_taxa`|default = None|A file listing taxa (10-digit codes) to apply the similarity filter on (e.g. sim_taxa.txt)|
 
 **For removing poor sequences (user informed):**
-|Parameter|Description|Help|
+|Parameter|Options|Help|
 |:---|:---|:---|
 |`--blacklist`|type = str|A file listing sequence IDs to remove from analysis (e.g. to_remove.txt)|
 
 **For removing sequences based on GC composition:**
 *Note: you must first identify sequences with OGA, OGG, OG6 using the OGidentifiers.py script [here](?) on Github*
-|Parameter|Description|Help|
+|Parameter|Options|Help|
 |:---|:---|:---|
 |`--og_identifier`|default = `OG`, choices = `OG`,`OG6`,`OGA`,`OGG`|Select sequences by GC width|
 
