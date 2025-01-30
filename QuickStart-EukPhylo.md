@@ -44,7 +44,7 @@ EukPhylo part 1 runs CDS (genome) or assembled transcripts (transcriptome) throu
     * db_OG
         * Hook *.dmnd file ([Current version Hook-1.0.dmnd])
         * Hook *.fasta file ([Current version Hook-1.0.fasta]) 
-* A folder called “Scripts” with scripts from [here](https://github.com/Katzlab/PhyloToL-6/tree/main/PTL1/Transcriptomes/Scripts) on Github
+* A folder called “Scripts” with scripts from [here](https://github.com/Katzlab/PhyloToL-6/tree/main/PTL1/Transcriptomes/Scripts) on GitHub
 
 ### Running:
 ```
@@ -81,7 +81,7 @@ To add the XPC option, only available for transcriptomes, user need to add the -
     * db_OG
         * Hook *.dmnd file ([Current version Hook-1.0.dmnd])
         * Hook *.fasta file ([Current version Hook-1.0.fasta]) 
-* A folder called “Scripts” with the 10 scripts from [here](https://github.com/Katzlab/PhyloToL-6/tree/main/PTL1/Genomes/Scripts) on Github. To run locally, pull out all scripts into main folder 
+* A folder called “Scripts” with the 10 scripts from [here](https://github.com/Katzlab/PhyloToL-6/tree/main/PTL1/Genomes/Scripts) on GitHub. To run locally, pull out all scripts into main folder 
 
 ### Running:
 ```
@@ -177,7 +177,7 @@ Below are several optional ways to parameterize EukPhylo Part 2
 
 **For removing sequences based on GC composition:**
 
-*Note: you must first identify sequences with OGA, OGG, OG6 using the GC_identifier.py script [here](https://github.com/Katzlab/EukPhylo/tree/main/Utilities/for_fastas) on Github*
+*Note: you must first identify sequences with OGA, OGG, OG6 using the GC_identifier.py script [here](https://github.com/Katzlab/EukPhylo/tree/main/Utilities/for_fastas) on GitHub*
 |Parameter|Options|Help|
 |:---|:---|:---|
 |`--og_identifier`|default = `OG`, choices = `OG`,`OG6`,`OGA`,`OGG`|Select sequences by GC width|
