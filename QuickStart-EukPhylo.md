@@ -165,8 +165,8 @@ For reducing number of similar sequences:
 |:---|:---|:---|
 |`--similarity_filter`|action = store_true|Run the similarity filter in pre-Guidance|
 |`--sim_cutoff`|default = 1, type = float|Sequences from the same taxa that are assigned to the same OG are removed if they are more similar than this cutoff|
-|Optional parameter|Description|Help| 
-    Optional options: only apply the option on some taxa
+|Optional parameter|Description|Help|
+|:---|:---|:---|
 |`--sim_taxa`|default = None|A file listing taxa (10-digit codes) to apply the similarity filter on (e.g. sim_taxa.txt)|
 
 For removing poor sequences (user informed):
@@ -180,6 +180,7 @@ Note: you must first identify sequences with OGA, OGG, OG6 using the OGidentifie
 |:---|:---|:---|
     * This needs first to identify the sequences by OGA, OGG, OG6, with the utility script OGidentifiers.py
 |`--og_identifier`|default = `OG`, choices = `OG`,`OG6`,`OGA`,`OGG`|Select sequences by GC width|
+
 ## Contamination Removal 
 
 ## Concatenation
