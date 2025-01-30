@@ -141,25 +141,24 @@ For additional input parameter options, see table below or run: `python phylotol
 
 
 ### Modularity of options
-Below are several optional ways to parameterize EukPhylo Part 2:
+Below are several optional ways to parameterize EukPhylo Part 2
 
+General:
 |Parameter|Description|Help|
 |:---|:---|:---|
 |`--force`|action = `store_true`|Overwrites all existing files in the `Output` folder|
-|`--tree_method`|default = `iqtree`, choices = `iqtree`, `raxml`, `all`|Change tree building software|
+|`--tree_method`|default = `iqtree`, choices = {`iqtree`, `raxml`, `all`|Change tree building software|
 
-* '--force', action = 'store_true', help = 'Overwrite all existing files in the "Output" folder.')
-* Changing tree building program 
-    * '--tree_method', default = 'iqtree', choices = {'iqtree', 'raxml', 'all'}, help = 'Program to use for tree-building')
-
-* Changing parameters for blast and Guidance
-    * '--blast_cutoff', default = 1e-20, type = float, help = 'Blast e-value cutoff')
-    * '--len_cutoff', default = 10, type = int, help = 'Amino acid length cutoff for removal of very short sequences after column removal in Guidance.')
-    * '--guidance_iters', default = 5, type = int, help = 'Number of Guidance iterations for sequence removal')
-    * '--seq_cutoff', default = 0.3, type = float, help = 'During guidance, taxa are removed if their score is below this cutoff')
-    * '--col_cutoff', default = 0.0, type = float, help = 'During guidance, columns are removed if their score is below this cutoff')
-    * '--res_cutoff', default = 0.0, type = float, help = 'During guidance, residues are removed if their score is below this cutoff')
-    * '--guidance_threads', default = 20, type = int, help = 'Number of threads to allocate to Guidance')
+For BLAST and GUIDANCE:
+|Parameter|Description|Help|
+|:---|:---|:---|
+|`--blast_cutoff`|default = 1e-20, type = float|Blast e-value cutoff|
+|`--len_cutoff`|default = 10, type = int|Amino acid length cutoff for removal of very short sequences after column removal in Guidance|
+|`--guidance_iters`|default = 5, type = int|Number of Guidance iterations for sequence removal|
+|`--seq_cutoff`|default = 0.3, type = float|During guidance, taxa are removed if their score is below this cutoff|
+|`--col_cutoff`|default = 0.0, type = float|During guidance, columns are removed if their score is below this cutoff|
+|`--res_cutoff`|default = 0.0, type = float|During guidance, residues are removed if their score is below this cutoff|
+|`--guidance_threads`|default = 20, type = int|`Number of threads to allocate to Guidance`|
 
 * Enabling the reduction of too similar sequences
     * Necessary options:
