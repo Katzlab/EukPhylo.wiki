@@ -149,7 +149,7 @@ Below are several optional ways to parameterize EukPhylo Part 2
 |`--force`|action = store_true|Overwrites all existing files in the `Output` folder|
 |`--tree_method`|default = `iqtree`, choices = {`iqtree`, `raxml`, `all`|Change tree building software|
 
-For BLAST and GUIDANCE:
+**For BLAST and GUIDANCE:**
 |Parameter|Description|Help|
 |:---|:---|:---|
 |`--blast_cutoff`|default = 1e-20, type = float|Blast e-value cutoff|
@@ -160,7 +160,7 @@ For BLAST and GUIDANCE:
 |`--res_cutoff`|default = 0.0, type = float|During guidance, residues are removed if their score is below this cutoff|
 |`--guidance_threads`|default = 20, type = int|Number of threads to allocate to Guidance|
 
-For reducing number of similar sequences:
+**For reducing number of similar sequences:**
 |Required parameter|Description|Help|
 |:---|:---|:---|
 |`--similarity_filter`|action = store_true|Run the similarity filter in pre-Guidance|
@@ -169,16 +169,15 @@ For reducing number of similar sequences:
 |:---|:---|:---|
 |`--sim_taxa`|default = None|A file listing taxa (10-digit codes) to apply the similarity filter on (e.g. sim_taxa.txt)|
 
-For removing poor sequences (user informed):
+**For removing poor sequences (user informed):**
 |Parameter|Description|Help|
 |:---|:---|:---|
 |`--blacklist`|type = str|A file listing sequence IDs to remove from analysis (e.g. to_remove.txt)|
 
-For removing sequences based on GC composition:
-Note: you must first identify sequences with OGA, OGG, OG6 using the OGidentifiers.py script [here](?) on Github
+**For removing sequences based on GC composition:**
+*Note: you must first identify sequences with OGA, OGG, OG6 using the OGidentifiers.py script [here](?) on Github*
 |Parameter|Description|Help|
 |:---|:---|:---|
-    * This needs first to identify the sequences by OGA, OGG, OG6, with the utility script OGidentifiers.py
 |`--og_identifier`|default = `OG`, choices = `OG`,`OG6`,`OGA`,`OGG`|Select sequences by GC width|
 
 ## Contamination Removal 
