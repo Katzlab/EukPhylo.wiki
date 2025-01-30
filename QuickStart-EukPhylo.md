@@ -143,7 +143,7 @@ For additional input parameter options, see table below or run: `python phylotol
 ### Modularity of options
 Below are several optional ways to parameterize EukPhylo Part 2
 
-General:
+**General:**
 |Parameter|Description|Help|
 |:---|:---|:---|
 |`--force`|action = store_true|Overwrites all existing files in the `Output` folder|
