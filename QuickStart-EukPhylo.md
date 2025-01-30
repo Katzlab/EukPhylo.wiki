@@ -176,6 +176,7 @@ Below are several optional ways to parameterize EukPhylo Part 2
 |`--blacklist`|type = str|A file listing sequence IDs to remove from analysis (e.g. to_remove.txt)|
 
 **For removing sequences based on GC composition:**
+
 *Note: you must first identify sequences with OGA, OGG, OG6 using the OGidentifiers.py script [here](?) on Github*
 |Parameter|Options|Help|
 |:---|:---|:---|
