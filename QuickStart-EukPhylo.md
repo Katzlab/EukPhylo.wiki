@@ -220,10 +220,10 @@ Options:
 
 ## Concatenation
 
-EukPhylo includes a option to choose orthologs and produce a concatenated alignement.
+EukPhylo includes an option to choose orthologs and produce a concatenated alignement.
 
 ### Set up
-* A folder called Output containing all outputs from the main pipeline (with Guidance, Trees, Pre-Guidance, NotGapTrimmed folders)
+* A folder called `Output` containing all outputs from the main pipeline (with Guidance, Trees, Pre-Guidance, NotGapTrimmed folders)
 * the Scripts folder
 * a list of taxa to concatenate
 
