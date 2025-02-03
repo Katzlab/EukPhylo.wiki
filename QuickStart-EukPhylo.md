@@ -183,5 +183,28 @@ Below are several optional ways to parameterize EukPhylo Part 2
 |`--og_identifier`|default = `OG`, choices = `OG`,`OG6`,`OGA`,`OGG`|Select sequences by GC width|
 
 ## Contamination Removal 
+Contamination removal within EukPhylo (also called Contamination Loop) allows for sequence removal based on Sisters/Subsisters identification or based on Clades diversity. An examplar run is available in [Figshare](https://figshare.com/articles/dataset/Examplar_runs_PhyloToL_and_CLoop/26662018)
+
+### Set up 
+* An input folder (called for example Input), with both 
+    * the treefiles 
+    * the fasta files matching the trees
+    * both set of files need to be name exactly the same except the extension (ex: File1.fasta, File1.tree)
+* An empty output folder (called for example Output)
+* a txt file containing the rules for contamination removal
+* the Scripts Folder
+
+### Running
+Basic running of the Contamination loop, with the sister mode:
+
+'python3 Scripts/phylotol.py  --start trees --end trees --data Input --output Output --contamination_loop seq --sister_rules sister_rules_file.txt  > log.out'
+
+Basic running of the Contamination loop, with the clade mode:
+
+'python3 Scripts/phylotol.py  --start trees --end trees --data Input --output Output --contamination_loop clade --clade_grabbing_rules_file clade_grabbing_rules.txt  > log.out'
+
+Options:
+
+
 
 ## Concatenation
