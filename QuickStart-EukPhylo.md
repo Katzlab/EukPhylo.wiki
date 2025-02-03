@@ -168,9 +168,9 @@ Below are several optional ways to parameterize EukPhylo Part 2
 |`--sim_taxa`|no|default = None|A file listing taxa (10-digit codes) to apply the similarity filter on (e.g. sim_taxa.txt)|
 
 **For removing poor sequences (user informed):**
-|Parameter|Options|Help|
-|:---|:---|:---|
-|`--blacklist`|type = str|A file listing sequence IDs to remove from analysis (e.g. to_remove.txt)|
+|Parameter|Description|
+|:---|:---|
+|`--blacklist`|type = str; A file listing sequence IDs to remove from analysis (e.g. to_remove.txt)|
 
 **For removing sequences based on GC composition:**
 
