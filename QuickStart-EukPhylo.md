@@ -197,11 +197,11 @@ Contamination removal within EukPhylo (also called Contamination Loop) allows fo
 ### Running
 Basic running of the Contamination loop, with the sister mode:
 
-'python3 Scripts/eukphylo.py  --start trees --end trees --data Input --output Output --contamination_loop seq --sister_rules sister_rules_file.txt  > log.out'
+`python3 Scripts/eukphylo.py  --start trees --end trees --data Input --output Output --contamination_loop seq --sister_rules sister_rules_file.txt  > log.out`
 
 Basic running of the Contamination loop, with the clade mode:
 
-'python3 Scripts/eukphylo.py  --start trees --end trees --data Input --output Output --contamination_loop clade --clade_grabbing_rules_file clade_grabbing_rules.txt  > log.out'
+`python3 Scripts/eukphylo.py  --start trees --end trees --data Input --output Output --contamination_loop clade --clade_grabbing_rules_file clade_grabbing_rules.txt  > log.out`
 
 Options:
 
