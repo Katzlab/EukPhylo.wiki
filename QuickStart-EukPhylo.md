@@ -197,14 +197,38 @@ Contamination removal within EukPhylo (also called Contamination Loop) allows fo
 ### Running
 Basic running of the Contamination loop, with the sister mode:
 
-'python3 Scripts/phylotol.py  --start trees --end trees --data Input --output Output --contamination_loop seq --sister_rules sister_rules_file.txt  > log.out'
+'python3 Scripts/eukphylo.py  --start trees --end trees --data Input --output Output --contamination_loop seq --sister_rules sister_rules_file.txt  > log.out'
 
 Basic running of the Contamination loop, with the clade mode:
 
-'python3 Scripts/phylotol.py  --start trees --end trees --data Input --output Output --contamination_loop clade --clade_grabbing_rules_file clade_grabbing_rules.txt  > log.out'
+'python3 Scripts/eukphylo.py  --start trees --end trees --data Input --output Output --contamination_loop clade --clade_grabbing_rules_file clade_grabbing_rules.txt  > log.out'
 
 Options:
 
+| Parameter  | Required | Options | Description | Default |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| --contamination_loop  | yes | seq, clade | The mode in which to run the CL | none |
+| --nloops  | no | any positive integer | Number of iterations | 5 |
+| --sister_rules  | only in sisters mode | Any valid path | Path to a text file containing 'sisters rules' | none |
+| --subsister_rules  | only in subsisters mode | Any valid path | Path to a text file containing 'subsisters rules' | none |
+| --clade_grabbing_rules  | only in clade mode | Any valid path | Path to a text file containing 'clade-grabbing rules' | none |
+| --clade_grabbing_exceptions  | no | Any valid path | List of taxa to _not_ remove for any reason | none |
+| --cl_tree_method | no | 'iqtree', 'raxml', 'fasttree', 'iqtree_fast' | Tree-building method to use in each contamination loop iteration. | fasttree |
+| --cl_alignment_method | no | 'mafft_only', 'guidance' | Alignment method to use in each contamination loop iteration. | mafft_only|
+| --cl_exclude_taxa | no | Any valid path | Path to a file containing taxon names present in input MSA/tree files but which should be removed in the first iteration of the contamination loop. | none |
 
 
 ## Concatenation
+
+EukPhylo includes a option to choose orthologs and produce a concatenated alignement.
+
+### Set up
+* A folder called Output containing all outputs from the main pipeline (with Guidance, Trees, Pre-Guidance, NotGapTrimmed folders)
+* the Scripts folder
+* a list of taxa to concatenate
+
+### Running
+
+Basic running of the concatenate mode
+
+`python eukphylo.py --start trees --concatenate --concat_target_taxa taxa_file.txt --data Output`
