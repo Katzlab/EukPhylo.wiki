@@ -218,7 +218,7 @@ Options:
 | --cl_exclude_taxa | no | Any valid path | Path to a file containing taxon names present in input MSA/tree files but which should be removed in the first iteration of the contamination loop. | none |
 
 
-## Concatenation
+## Concatenation:
 
 EukPhylo includes an option to choose orthologs and produce a concatenated alignement.
 
@@ -227,7 +227,7 @@ EukPhylo includes an option to choose orthologs and produce a concatenated align
 * the Scripts folder
 * a list of taxa to concatenate
 
-### Running
+### Running:
 
 Basic running of the concatenate mode
 
