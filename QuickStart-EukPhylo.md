@@ -161,14 +161,11 @@ Below are several optional ways to parameterize EukPhylo Part 2
 |`--guidance_threads`|default = 20, type = int|Number of threads to allocate to Guidance|
 
 **For reducing number of similar sequences:**
-|Required parameter|Options|Help|
-|:---|:---|:---|
-|`--similarity_filter`|action = store_true|Run the similarity filter in pre-Guidance|
-|`--sim_cutoff`|default = 1, type = float|Sequences from the same taxa that are assigned to the same OG are removed if they are more similar than this cutoff|
-
-|Optional parameter|Options|Help|
-|:---|:---|:---|
-|`--sim_taxa`|default = None|A file listing taxa (10-digit codes) to apply the similarity filter on (e.g. sim_taxa.txt)|
+|Parameter|Required|Options|Help|
+|:---|:---|:---|:---|
+|`--similarity_filter`|yes|action = store_true|Run the similarity filter in pre-Guidance|
+|`--sim_cutoff`|yes|default = 1, type = float|Sequences from the same taxa that are assigned to the same OG are removed if they are more similar than this cutoff|
+|`--sim_taxa`|no|default = None|A file listing taxa (10-digit codes) to apply the similarity filter on (e.g. sim_taxa.txt)|
 
 **For removing poor sequences (user informed):**
 |Parameter|Options|Help|
