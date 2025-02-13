@@ -11,8 +11,7 @@ Example output files for EukPhylo part 2 and the contamination loop can be found
  
 # Installation 
 
-## Dependencies
-The following are required to run EukPhylo part 1, and only needs to be done once. The dependencies are confirmed to work using the version numbers in parentheses, though other versions may work as well.
+The following dependencies are required to run EukPhylo part 2, and only needs to be done once. The dependencies are confirmed to work using the version numbers in parentheses, though other versions may work as well.
 * Python 3, and the following libraries:
     * [Biopython](https://biopython.org/docs/latest/index.html) (version 1.75)
     * [ETE3](http://etetoolkit.org/) (version 3.1.2.)
