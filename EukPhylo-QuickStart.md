@@ -2,7 +2,7 @@
 
 ## Dockerfile
 
-The docker file can be executed with:
+The [docker file](https://github.com/Katzlab/EukPhylo/blob/Docker/PTL2/Dockerfile) can be executed with:
 
 ```bash
 cd EukPhylo
