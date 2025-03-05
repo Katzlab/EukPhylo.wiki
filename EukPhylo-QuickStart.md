@@ -1,8 +1,8 @@
 > Note: The EukPhylo pipeline is currently being dockerised for easier installation and use. More information about the dockerfile can be found here -  [Docker branch](https://github.com/Katzlab/EukPhylo/tree/Docker)
 
-## Dockerfile
+## Docker
 
-The [docker file](https://github.com/Katzlab/EukPhylo/blob/Docker/PTL2/Dockerfile) can be executed with:
+Users will need to have the docker software running and installed. The [docker file](https://github.com/Katzlab/EukPhylo/blob/Docker/PTL2/Dockerfile) can be executed with:
 
 ```bash
 # Build the container
