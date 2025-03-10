@@ -9,7 +9,7 @@ Note that EukPhylo used to go by the name of "PhyloToL," hence some residual ins
 > Note: The EukPhylo pipeline is currently being dockerised for easier installation and use. This is still in progress so please do not install. More information about the dockerfile can be found here -  [Docker branch](https://github.com/Katzlab/EukPhylo/tree/Docker)
 ## Dockerfile
 
-Users will need to have the docker software running and installed. The [docker file](https://github.com/Katzlab/EukPhylo/blob/Docker/PTL2/Dockerfile) for part 2 can be executed with:
+We are in the process of containerizing EukPhylo with Docker, and we have started with Part 2. This work is ongoing, and users will need to have the docker software running and installed. The [docker file](https://github.com/Katzlab/EukPhylo/blob/Docker/PTL2/Dockerfile) for part 2 can be executed with:
 
 ```bash
 # Build the container
