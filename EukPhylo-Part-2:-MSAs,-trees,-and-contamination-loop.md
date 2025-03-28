@@ -194,7 +194,7 @@ You can also change the tree-building method using the `--cl_tree_method` argume
 
 #### Sisters/subsisters mode
 
-Below are the parameters for running sisters/subsisters. You must give a rules file to EITHER --sister_rules or --subsister_rules, or both.
+Below are the parameters for running sisters/subsisters. You must give a rules file to EITHER `--sister_rules` or `--subsister_rules`, or both.
 
 | Parameter  | Required | Options | Description | Default |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
