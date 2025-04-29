@@ -194,7 +194,7 @@ Below are several optional ways to parameterize EukPhylo Part 2
 |`--og_identifier`|`OG`, `OG6`, `OGA`, `OGG`|Select sequences by GC width|`OG`
 
 ## Contamination Removal 
-Contamination removal within EukPhylo (also called Contamination Loop or CL) allows for sequence removal based on Sisters/Subsisters identification or based on Clades diversity. An examplar run is available in [Figshare](https://figshare.com/articles/dataset/Examplar_runs_PhyloToL_and_CLoop/26662018)
+Contamination removal within EukPhylo (also called Contamination Loop or CL) allows for sequence removal based on Sisters/Subsisters identification or based on Clades diversity. An examplar run is available in [Figshare](https://figshare.com/projects/EukPhylo_Supplemental_Files/196552)
 
 ### Set up:
 * An input folder (called for example Input), with both 
