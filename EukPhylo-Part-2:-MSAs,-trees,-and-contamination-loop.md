@@ -135,7 +135,7 @@ Argument | Default | Choices | Description
 
 ## Gene trees
 
-After homology assessment and building MSAs (the Guidance step), EukPhylo trims alignments and build trees. By default, alignments are trimmed at 0.95% with TrimAL, and trees by default are built by IqTREE with an LG+G model; users may choose to use a different third-party tool for phylogenetic reconstruction.
+After homology assessment and building MSAs (the Guidance step), EukPhylo trims alignments and build trees. By default, columns in the alignments are trimmed at 70% gaps with TrimAL, and trees by default are built by IqTREE with an LG+G model; users may choose to use a different third-party tool for phylogenetic reconstruction.
  
 Argument | Default | Choices | Description
 -- | -- | -- | --
