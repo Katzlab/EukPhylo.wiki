@@ -162,7 +162,7 @@ Below are several optional ways to parameterize EukPhylo Part 2
 |Parameter|Options|Description|Default|
 |:---|:---|:---|:---|
 |`--force`||Overwrites all existing files in the `Output` folder|NA|
-|`--tree_method`|`iqtree`, `iqtree_fast`, `raxml`, `fasttree`|Change tree building software|`iqtree`|
+|`--tree_method`|`iqtree`, `iqtree_fast`, `raxml`, `fasttree`|Change tree building software|`iqtree_fast`|
 
 **For BLAST and GUIDANCE:**
 |Parameter|Options|Description|Default|
