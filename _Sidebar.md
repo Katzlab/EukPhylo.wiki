@@ -7,4 +7,4 @@
 * [TroubleShooting & FAQs](https://github.com/Katzlab/EukPhylo/wiki/TroubleShooting-&-FAQs)
 
 * [Pop_Analyses_DRAFT](https://github.com/Katzlab/EukPhylo/wiki/Pop_Analyses_DRAFT)
-* [Metatranscriptomics](https://github.com/Katzlab/EukPhylo/wiki/Metatranscriptomics)
+* [Metatranscriptomics_DRAFT](https://github.com/Katzlab/EukPhylo/wiki/Metatranscriptomics)
