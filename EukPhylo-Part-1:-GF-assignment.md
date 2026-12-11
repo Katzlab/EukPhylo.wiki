@@ -72,6 +72,9 @@ Replacing the EukPhylo Hook Database with a user-defined set of gene families is
 * The hook then is put in the db_OG database folder prior to running Part 1
 * Be aware that you must give your fasta file and your Diamond database the same exact prefix, or else your run will fail at the end. For example, the Katzlab Hook-6.6 files are named: `Hook-6.6.fasta`, `Hook-6.6.dmnd`
 
+##### The PHook Database
+The PHook or prokaryotic hook is a database of proteins that are largely prokaryotic and/or that are not in our hook db. The PHook has two types of gene families, the first are those assigned to a gene family by OrthoMCL labelled OG6 and the second are those created by clustering the proteins to create a gene family labelled OGB. Overall, the PHook has 1,046,121 seqs from 398,701 gene families. The files are named: `PHook2.2.fasta`, `PHook2.2.dmnd`.
+
 # Running EukPhylo part 1
 
 ## Processing transcriptomes
